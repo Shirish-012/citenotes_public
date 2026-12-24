@@ -4,7 +4,7 @@
 
 ### [Try the live demo](https://citenotes.vercel.app/demo) · [Website](https://citenotes.vercel.app) · [Benchmark page](https://citenotes.vercel.app/benchmark)
 
-The demo needs no sign-in. It runs on two MIT OpenCourseWare courses.
+The demo needs no sign-in. It runs on two MIT OpenCourseWare courses. To ask about your own notes, [sign in with any Google account](https://citenotes.vercel.app/login).
 
 [![CiteNotes answering a question, with the cited passage highlighted in the PDF](images/citenotes-answer.png)](https://citenotes.vercel.app/demo)
 
