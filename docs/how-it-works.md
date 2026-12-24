@@ -4,15 +4,10 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    U["Browser"] --> W["Website<br/>Next.js on Vercel"]
-    W -->|"questions, streamed answers"| A["API<br/>FastAPI container on Vercel"]
-    A --> P[("Postgres + pgvector<br/>Supabase")]
-    A --> S[("Private file storage<br/>Supabase")]
-    A --> L["Models inside the container<br/>embeddings, reranker, OCR"]
-    A --> B["Amazon Bedrock<br/>DeepSeek V3.2, Qwen3-VL"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../charts/architecture-dark.svg">
+  <img alt="The browser talks to a Next.js website, which talks to a FastAPI container. The API uses a Postgres database, private file storage, local models, and AI models on Amazon Bedrock" src="../charts/architecture-light.svg" width="640">
+</picture>
 
 One Postgres database holds the app's data, the vectors and the keyword index, so there's no separate vector database to run. The embedding and reranking models run inside the API's own container, so searching costs nothing per question. Only reading difficult scans, rewriting follow-ups and writing answers call a paid model.
 
@@ -46,7 +41,7 @@ Long pieces search well, but 96% of them run over a page break, so a citation th
 - **No stored cloud keys.** The server swaps its hosting identity for temporary access that can only call AI models.
 - **Hard spending limits.** Money is reserved before each AI call, so many requests at once can't slip past a limit. There are limits per person, per month and in total, with a separate cut-off in AWS behind them.
 - **Rate limits** on questions, uploads and requests.
-- **Study use only.** Requests that aren't about the uploaded material are refused.
+- **Study use only.** The AI is told to refuse requests that aren't about the uploaded material. It refused all 12 in a test.
 
 ## Design decisions
 

@@ -35,27 +35,10 @@ All metrics, the method and the limits are in [Results and experiments](docs/res
 
 ## The pipeline
 
-```mermaid
-flowchart TB
-    subgraph upload["When you upload a file"]
-        direction LR
-        F["PDF, PPTX, DOCX,<br/>JPG, PNG"] --> R["Read the text<br/>OCR for scans"]
-        R --> C["Split<br/>480 tokens, 50 overlap"]
-        C --> E["Embed<br/>bge-base, 768 dims"]
-        E --> D[("Postgres<br/>+ pgvector")]
-    end
-    subgraph ask["When you ask a question"]
-        direction LR
-        Q["Question"] --> S1["Search by meaning<br/>top 20"]
-        Q --> S2["Search by keyword<br/>top 20"]
-        S1 --> M["Merge<br/>RRF, k = 60"]
-        S2 --> M
-        M --> K["Rerank<br/>MiniLM, keep 6"]
-        K --> G["Answer<br/>DeepSeek V3.2"]
-        G --> V["Check citations<br/>find the page"]
-    end
-    upload --> ask
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/pipeline-dark.svg">
+  <img alt="Upload: read the text, split into 480-token pieces, embed with bge-base, store in Postgres. Question: search by meaning and by keyword, merge, rerank to 6, answer with DeepSeek V3.2, check the citations" src="charts/pipeline-light.svg" width="640">
+</picture>
 
 Each step is explained in [How it works](docs/how-it-works.md).
 
@@ -106,9 +89,9 @@ Searching both ways beat either one alone, and reranking added more. The steps a
 | --- | --- |
 | [How it works](docs/how-it-works.md) | Every pipeline step, the architecture, and how data and spending are protected |
 | [Parameters](docs/parameters.md) | Every setting, its value and why |
-| [Results and experiments](docs/results.md) | The exam, all metrics, all five experiments, and the limits |
+| [Results and experiments](docs/results.md) | The exam, all metrics, every experiment, and the limits |
 | [data/](data) | The scores behind every chart, as CSV |
-| [charts/](charts) | The charts and the script that draws them |
+| [charts/](charts) | The charts and diagrams, and the scripts that draw them |
 
 ## Credits
 

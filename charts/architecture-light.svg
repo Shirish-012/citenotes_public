@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-label="The CiteNotes architecture" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="640" height="256" fill="#ffffff"/>
+<rect x="20" y="20" width="140" height="70" rx="8" fill="#eef5fd" stroke="#9dc8f7" stroke-width="1.5"/>
+<text x="90.0" y="60.0" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">Browser</text>
+<rect x="210" y="20" width="160" height="70" rx="8" fill="#eef5fd" stroke="#9dc8f7" stroke-width="1.5"/>
+<text x="290.0" y="51.0" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">Website</text>
+<text x="290.0" y="70.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">Next.js on Vercel</text>
+<rect x="420" y="20" width="200" height="70" rx="8" fill="#eef5fd" stroke="#9dc8f7" stroke-width="1.5"/>
+<text x="520.0" y="42.0" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">API</text>
+<text x="520.0" y="61.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">FastAPI container</text>
+<text x="520.0" y="78.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">on Vercel</text>
+<path d="M160 55 L204 55" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<path d="M210 55 L201 50 L201 60 Z" fill="#257de0"/>
+<path d="M370 55 L414 55" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<path d="M420 55 L411 50 L411 60 Z" fill="#257de0"/>
+<rect x="20" y="160" width="144" height="78" rx="8" fill="#eef5fd" stroke="#9dc8f7" stroke-width="1.5"/>
+<text x="92.0" y="186.0" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">Database</text>
+<text x="92.0" y="205.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">Postgres, pgvector</text>
+<text x="92.0" y="222.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">on Supabase</text>
+<path d="M520 90 L520 125 L92 125 L92 154" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<path d="M92 160 L87 151 L97 151 Z" fill="#257de0"/>
+<rect x="172" y="160" width="144" height="78" rx="8" fill="#eef5fd" stroke="#9dc8f7" stroke-width="1.5"/>
+<text x="244.0" y="186.0" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">Private files</text>
+<text x="244.0" y="205.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">storage</text>
+<text x="244.0" y="222.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">on Supabase</text>
+<path d="M520 90 L520 125 L244 125 L244 154" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<path d="M244 160 L239 151 L249 151 Z" fill="#257de0"/>
+<rect x="324" y="160" width="144" height="78" rx="8" fill="#eef5fd" stroke="#9dc8f7" stroke-width="1.5"/>
+<text x="396.0" y="186.0" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">Local models</text>
+<text x="396.0" y="205.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">embed, rerank, OCR</text>
+<text x="396.0" y="222.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">in the container</text>
+<path d="M520 90 L520 125 L396 125 L396 154" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<path d="M396 160 L391 151 L401 151 Z" fill="#257de0"/>
+<rect x="476" y="160" width="144" height="78" rx="8" fill="#eef5fd" stroke="#9dc8f7" stroke-width="1.5"/>
+<text x="548.0" y="186.0" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">AI models</text>
+<text x="548.0" y="205.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">DeepSeek, Qwen3-VL</text>
+<text x="548.0" y="222.0" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="middle">on Bedrock</text>
+<path d="M520 90 L520 125 L548 125 L548 154" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<path d="M548 160 L543 151 L553 151 Z" fill="#257de0"/>
+</svg>
