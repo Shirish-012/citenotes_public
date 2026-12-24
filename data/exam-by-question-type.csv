@@ -1,0 +1,7 @@
+question_type,system,correct,questions
+Needs one passage,AI alone,0.6567,67
+Needs one passage,Simple RAG,0.8806,67
+Needs one passage,CiteNotes,0.903,67
+Needs two passages,AI alone,0.4167,18
+Needs two passages,Simple RAG,0.7222,18
+Needs two passages,CiteNotes,0.8333,18

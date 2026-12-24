@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 238" width="640" height="238" role="img" aria-label="Correct answers on the held-out exam" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="640" height="238" fill="#ffffff"/>
+<text x="20.0" y="32.0" font-size="18" font-weight="600" fill="#191919" text-anchor="start">Correct answers on the held-out exam</text>
+<text x="20.0" y="54.0" font-size="13" font-weight="400" fill="#666666" text-anchor="start">85 questions. Thin lines are 95% intervals.</text>
+<line x1="116.0" y1="72.0" x2="116.0" y2="200.0" stroke="#e4e4e4" stroke-width="1.0"/>
+<text x="116.0" y="218.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0%</text>
+<line x1="231.0" y1="72.0" x2="231.0" y2="200.0" stroke="#e4e4e4" stroke-width="1.0"/>
+<text x="231.0" y="218.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">25%</text>
+<line x1="346.0" y1="72.0" x2="346.0" y2="200.0" stroke="#e4e4e4" stroke-width="1.0"/>
+<text x="346.0" y="218.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">50%</text>
+<line x1="461.0" y1="72.0" x2="461.0" y2="200.0" stroke="#e4e4e4" stroke-width="1.0"/>
+<text x="461.0" y="218.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">75%</text>
+<line x1="576.0" y1="72.0" x2="576.0" y2="200.0" stroke="#e4e4e4" stroke-width="1.0"/>
+<text x="576.0" y="218.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">100%</text>
+<text x="104.0" y="99.0" font-size="14" font-weight="400" fill="#191919" text-anchor="end">AI alone</text>
+<path d="M116.0 82 H390.7 Q394.7 82 394.7 86 V102 Q394.7 106 390.7 106 H116.0 Z" fill="#00b894"/>
+<line x1="354.1" y1="94.0" x2="435.3" y2="94.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="354.1" y1="90.0" x2="354.1" y2="98.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="435.3" y1="90.0" x2="435.3" y2="98.0" stroke="#191919" stroke-width="1.5"/>
+<text x="443.3" y="99.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">60.6%</text>
+<text x="104.0" y="139.0" font-size="14" font-weight="400" fill="#191919" text-anchor="end">Simple RAG</text>
+<path d="M116.0 122 H501.7 Q505.7 122 505.7 126 V142 Q505.7 146 501.7 146 H116.0 Z" fill="#f47230"/>
+<line x1="470.5" y1="134.0" x2="538.1" y2="134.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="470.5" y1="130.0" x2="470.5" y2="138.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="538.1" y1="130.0" x2="538.1" y2="138.0" stroke="#191919" stroke-width="1.5"/>
+<text x="546.1" y="139.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">84.7%</text>
+<text x="104.0" y="179.0" font-size="14" font-weight="600" fill="#191919" text-anchor="end">CiteNotes</text>
+<path d="M116.0 162 H520.6 Q524.6 162 524.6 166 V182 Q524.6 186 520.6 186 H116.0 Z" fill="#257de0"/>
+<line x1="494.8" y1="174.0" x2="551.7" y2="174.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="494.8" y1="170.0" x2="494.8" y2="178.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="551.7" y1="170.0" x2="551.7" y2="178.0" stroke="#191919" stroke-width="1.5"/>
+<text x="559.7" y="179.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">88.8%</text>
+</svg>

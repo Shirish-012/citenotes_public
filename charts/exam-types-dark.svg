@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 304" width="640" height="304" role="img" aria-label="Correct answers by type of question" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="640" height="304" fill="#0d1117"/>
+<text x="20.0" y="32.0" font-size="18" font-weight="600" fill="#efefef" text-anchor="start">Correct answers by type of question</text>
+<text x="20.0" y="54.0" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">Held-out exam, by how many passages the question needs</text>
+<rect x="20" y="72" width="12" height="12" rx="3" fill="#00a888"/>
+<text x="38.0" y="82.0" font-size="13" font-weight="400" fill="#efefef" text-anchor="start">AI alone</text>
+<rect x="121.2" y="72" width="12" height="12" rx="3" fill="#e76624"/>
+<text x="139.2" y="82.0" font-size="13" font-weight="400" fill="#efefef" text-anchor="start">Simple RAG</text>
+<rect x="237.2" y="72" width="12" height="12" rx="3" fill="#338ced"/>
+<text x="255.2" y="82.0" font-size="13" font-weight="400" fill="#efefef" text-anchor="start">CiteNotes</text>
+<line x1="124.0" y1="98.0" x2="124.0" y2="266.0" stroke="#2b3038" stroke-width="1.0"/>
+<text x="124.0" y="284.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">0%</text>
+<line x1="237.0" y1="98.0" x2="237.0" y2="266.0" stroke="#2b3038" stroke-width="1.0"/>
+<text x="237.0" y="284.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">25%</text>
+<line x1="350.0" y1="98.0" x2="350.0" y2="266.0" stroke="#2b3038" stroke-width="1.0"/>
+<text x="350.0" y="284.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">50%</text>
+<line x1="463.0" y1="98.0" x2="463.0" y2="266.0" stroke="#2b3038" stroke-width="1.0"/>
+<text x="463.0" y="284.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">75%</text>
+<line x1="576.0" y1="98.0" x2="576.0" y2="266.0" stroke="#2b3038" stroke-width="1.0"/>
+<text x="576.0" y="284.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">100%</text>
+<text x="112.0" y="136.0" font-size="14" font-weight="400" fill="#efefef" text-anchor="end">One passage</text>
+<text x="112.0" y="154.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="end">67 questions</text>
+<path d="M124.0 106 H416.8 Q420.8 106 420.8 110 V123 Q420.8 127 416.8 127 H124.0 Z" fill="#00a888"/>
+<text x="428.8" y="121.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">65.7%</text>
+<path d="M124.0 129 H518.0 Q522.0 129 522.0 133 V146 Q522.0 150 518.0 150 H124.0 Z" fill="#e76624"/>
+<text x="530.0" y="144.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">88.1%</text>
+<path d="M124.0 152 H528.2 Q532.2 152 532.2 156 V169 Q532.2 173 528.2 173 H124.0 Z" fill="#338ced"/>
+<text x="540.2" y="167.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">90.3%</text>
+<text x="112.0" y="218.0" font-size="14" font-weight="400" fill="#efefef" text-anchor="end">Two passages</text>
+<text x="112.0" y="236.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="end">18 questions</text>
+<path d="M124.0 188 H308.3 Q312.3 188 312.3 192 V205 Q312.3 209 308.3 209 H124.0 Z" fill="#00a888"/>
+<text x="320.3" y="203.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">41.7%</text>
+<path d="M124.0 211 H446.4 Q450.4 211 450.4 215 V228 Q450.4 232 446.4 232 H124.0 Z" fill="#e76624"/>
+<text x="458.4" y="226.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">72.2%</text>
+<path d="M124.0 234 H496.7 Q500.7 234 500.7 238 V251 Q500.7 255 496.7 255 H124.0 Z" fill="#338ced"/>
+<text x="508.7" y="249.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">83.3%</text>
+</svg>

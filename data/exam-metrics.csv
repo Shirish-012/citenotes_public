@@ -1,0 +1,22 @@
+metric,system,value,low,high,questions
+Correct answers (85 answerable questions),AI alone,0.6059,0.5176,0.6941,85
+Correct answers (85 answerable questions),Simple RAG,0.8471,0.7706,0.9176,85
+Correct answers (85 answerable questions),CiteNotes,0.8882,0.8235,0.9471,85
+Needed evidence that reached the AI,Simple RAG,0.8,0.7176,0.8765,85
+Needed evidence that reached the AI,CiteNotes,0.8765,0.8118,0.9294,85
+Right passage ranked first,Simple RAG,0.5529,0.4471,0.6588,85
+Right passage ranked first,CiteNotes,0.6706,0.5647,0.7647,85
+Right passage in the top 5,Simple RAG,0.8353,0.7529,0.9059,85
+Right passage in the top 5,CiteNotes,0.9176,0.8588,0.9647,85
+MRR@10,Simple RAG,0.6857,0.6053,0.7645,85
+MRR@10,CiteNotes,0.7732,0.6985,0.842,85
+Claims supported by the cited passage,Simple RAG,0.8842,0.8299,0.9333,80
+Claims supported by the cited passage,CiteNotes,0.8972,0.8401,0.9478,84
+Answers with an unsupported claim,Simple RAG,0.25,0.1625,0.35,80
+Answers with an unsupported claim,CiteNotes,0.1786,0.0952,0.2619,84
+Cited pages that hold the expected evidence,Simple RAG,0.8171,0.7398,0.8862,82
+Cited pages that hold the expected evidence,CiteNotes,0.8558,0.794,0.9116,83
+Refused when the notes lack the answer,Simple RAG,0.9412,0.8235,1.0,17
+Refused when the notes lack the answer,CiteNotes,0.8824,0.7059,1.0,17
+Refused although the notes have the answer,Simple RAG,0.0706,0.0235,0.1294,85
+Refused although the notes have the answer,CiteNotes,0.0353,0.0,0.0824,85
